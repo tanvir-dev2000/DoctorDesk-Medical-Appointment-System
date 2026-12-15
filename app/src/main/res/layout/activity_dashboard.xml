@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    >
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="My Account"
+        android:gravity="center|bottom"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:padding="10dp"
+        android:background="#40AA5C"
+        android:textColor="#FFFFFF"
+        />
+
+    <!-- Top view: user info or sign-in prompt -->
+    <RelativeLayout
+        android:id="@+id/pnlTop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:layout_margin="12dp"
+        android:background="#EEEEEE">
+
+        <!-- Logged-in panel -->
+        <LinearLayout
+            android:id="@+id/pnlLoggedIn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvUserName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+
+            <!-- User Email (Like Doctor Qualifications) -->
+            <TextView
+                android:id="@+id/tvUserEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="#E3F2FD"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#1976D2"
+                android:padding="4dp"
+                android:layout_marginTop="2dp" />
+
+            <TextView
+                android:id="@+id/tvUserDOB"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="14sp"
+                android:textColor="#666666"
+                android:layout_marginTop="2dp" />
+
+            <TextView
+                android:id="@+id/tvProfileLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your profile. Appointments below."
+                android:textSize="12sp"
+                android:textColor="#888888"
+                android:layout_marginTop="8dp" />
+
+            <Button
+                android:id="@+id/btnViewAccount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View"
+                android:layout_marginTop="8dp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#41ab5d"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- Logged-out panel -->
+        <LinearLayout
+            android:id="@+id/pnlLoggedOut"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Sign in to book appointments" />
+
+            <Button
+                android:id="@+id/btnGoLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sign In"
+                android:backgroundTint="#41ab5d"/>
+        </LinearLayout>
+    </RelativeLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Available Doctors"
+        android:textStyle="bold"
+        android:paddingTop="12dp"
+        android:paddingBottom="6dp"
+        android:layout_margin="12dp"/>
+
+    <!-- Doctors list -->
+    <ListView
+        android:id="@+id/listDoctors"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#CCCCCC"
+        android:dividerHeight="1dp"
+        android:choiceMode="singleChoice"
+        android:layout_margin="12dp"/>
+</LinearLayout>

@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tvDoctorTitle"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="Book — Dr. S.M. Azad"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:gravity="center|bottom"
+            android:padding="10dp"
+            android:background="#40AA5C"
+            android:textColor="#FFFFFF" />
+
+
+
+        <!-- Doctor Info Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:background="#FFFFFF">
+
+            <!-- Doctor Avatar -->
+            <TextView
+                android:id="@+id/tvDocInitials"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="#FFE0B2"
+                android:text="DS"
+                android:textColor="#FF9800"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:textSize="18sp" />
+
+            <!-- Doctor Details -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvDocName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dr. S.M. Azad"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:textColor="#000000" />
+
+                <TextView
+                    android:id="@+id/tvDocQualifications"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MBBS, MS (Neuro Surgery)"
+                    android:textSize="12sp"
+                    android:textColor="#666666" />
+
+                <TextView
+                    android:id="@+id/tvSpecialtyBadge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="#F3E5F5"
+                    android:text="Neurosurgeon"
+                    android:textColor="#9C27B0"
+                    android:textSize="10sp"
+                    android:padding="4dp"
+                    android:layout_marginTop="4dp" />
+
+                <TextView
+                    android:id="@+id/tvDocHospital"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Central Hospital"
+                    android:textSize="12sp"
+                    android:textColor="#4CAF50"
+                    android:layout_marginTop="2dp" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="4dp">
+
+                    <TextView
+                        android:id="@+id/tvDocExperience"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="10+ Years"
+                        android:textSize="12sp"
+                        android:textColor="#666666" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=" ★ "
+                        android:textColor="#FF9800"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tvDocRating"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="4.6 (267)"
+                        android:textSize="12sp"
+                        android:textColor="#666666" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvDocFee"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Fee: ৳700"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:textColor="#000000"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Select Date Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select appointment date"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:paddingBottom="8dp"
+            android:textColor="#000000" />
+
+        <!-- Date Picker EditText -->
+        <EditText
+            android:id="@+id/etAppointmentDate"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Tap to select appointment date"
+            android:background="#F5F5F5"
+            android:padding="12dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="16dp"
+            android:focusable="false"
+            android:clickable="true"
+            android:drawableEnd="@android:drawable/ic_menu_my_calendar" />
+
+        <!-- Available Time Slots -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Available time slots (5:00PM – 10:00PM, 15-min)"
+            android:textSize="14sp"
+            android:padding="16dp"
+            android:paddingBottom="8dp"
+            android:textColor="#000000" />
+
+        <!-- Time Slots Grid -->
+        <GridView
+            android:id="@+id/gridTimeSlots"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:numColumns="6"
+            android:padding="16dp"
+            android:horizontalSpacing="8dp"
+            android:verticalSpacing="8dp"
+            android:stretchMode="columnWidth"
+            android:scrollbars="vertical" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Patient information"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:paddingBottom="8dp"
+            android:textColor="#000000" />
+
+        <!-- Patient Type Selection -->
+        <Spinner
+            android:id="@+id/spinnerPatient"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@android:drawable/editbox_dropdown_light_frame"
+            android:layout_marginHorizontal="16dp" />
+
+        <!-- Patient Form -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:text="Full Name:"
+                    android:paddingVertical="3dp"/>
+
+                <EditText
+                    android:id="@+id/etPatientName"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="Full name"
+                    android:background="@android:drawable/editbox_background"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="Weight (kg)"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:paddingVertical="3dp"
+                    android:layout_marginEnd="4dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="Height (ft)"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:paddingVertical="3dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_marginStart="4dp"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:text="Height (inch)"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:paddingVertical="3dp"
+                    android:layout_marginStart="4dp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+
+                <EditText
+                    android:id="@+id/etWeightKg"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:inputType="numberDecimal"
+                    android:hint="Weight (kg)"
+                    android:background="@android:drawable/editbox_background"
+                    android:padding="12dp"
+                    android:layout_marginEnd="4dp" />
+
+                <EditText
+                    android:id="@+id/etHeightFeet"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:inputType="number"
+                    android:hint="Height (ft)"
+                    android:background="@android:drawable/editbox_background"
+                    android:padding="12dp"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp" />
+
+                <EditText
+                    android:id="@+id/etHeightInch"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:inputType="number"
+                    android:hint="Height (in)"
+                    android:background="@android:drawable/editbox_background"
+                    android:padding="12dp"
+                    android:layout_marginStart="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:text="Phone:"
+                    android:paddingVertical="3dp"/>
+
+                <EditText
+                    android:id="@+id/etPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:inputType="phone"
+                    android:hint="Phone number"
+                    android:background="@android:drawable/editbox_background"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:text="Date Of Birth:"
+                    android:paddingVertical="3dp"/>
+
+                <EditText
+                    android:id="@+id/etDateOfBirth"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:hint="Tap to select date of birth"
+                    android:background="@android:drawable/editbox_background"
+                    android:padding="12dp"
+                    android:layout_marginBottom="4dp"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:drawableEnd="@android:drawable/ic_menu_my_calendar" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <CheckBox
+                    android:id="@+id/cbReportOnly"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Report only" />
+
+                <CheckBox
+                    android:id="@+id/cbVisitedWithinWeek"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Visited Last week " />
+            </LinearLayout>
+
+            <!-- Expected Fee -->
+            <TextView
+                android:id="@+id/tvExpectedFee"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Expected Fee: ৳700         (inc. VAT)"
+                android:textSize="14sp"
+                android:textColor="#666666"
+                android:paddingVertical="8dp" />
+
+            <TextView
+                android:id="@+id/tvVisitedDC"
+                android:layout_width="220dp"
+                android:layout_height="wrap_content"
+                android:text="Dicounted: ৳700 (for report)"
+                android:textSize="14sp"
+                android:background="#fbd9d3"
+                android:textColor="#ee2400"
+                android:layout_marginVertical="4dp"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/tvReportDC"
+                android:layout_width="220dp"
+                android:layout_height="wrap_content"
+                android:text="Dicounted: ৳700 (repeated visit)"
+                android:textSize="14sp"
+                android:background="#fbd9d3"
+                android:textColor="#ee2400"
+                android:layout_marginVertical="4dp"
+                android:visibility="gone"/>
+
+            <TextView
+                android:id="@+id/tvCalculatedFee"
+                android:layout_width="220dp"
+                android:layout_height="wrap_content"
+                android:text="Calculated Fee: ৳700       (inc. VAT)"
+                android:textSize="14sp"
+                android:background="#52bf90"
+                android:textColor="@color/white"
+                android:layout_marginVertical="4dp" />
+
+            <!-- Confirm Button -->
+            <Button
+                android:id="@+id/btnConfirmAppointment"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Confirm Appointment"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#41ab5d"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp" />
+
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Cancel"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#41ab5d"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

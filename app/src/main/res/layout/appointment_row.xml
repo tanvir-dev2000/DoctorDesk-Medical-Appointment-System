@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <!-- Doctor Avatar/Initials -->
+    <TextView
+        android:id="@+id/tvApptDocInitials"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="#FFE0B2"
+        android:text="DS"
+        android:textColor="#FF9800"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textSize="16sp" />
+
+    <!-- Appointment Details -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="12dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvApptDoctor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dr. S.M. Azad"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#000000" />
+
+        <TextView
+            android:id="@+id/tvApptQualifications"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MBBS, MS (Neuro Surgery)"
+            android:textSize="12sp"
+            android:textColor="#666666" />
+
+        <TextView
+            android:id="@+id/tvApptSpecialty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#F3E5F5"
+            android:text="Neurosurgeon"
+            android:textColor="#9C27B0"
+            android:textSize="10sp"
+            android:padding="4dp"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/tvApptHospital"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Central Hospital"
+            android:textSize="12sp"
+            android:textColor="#4CAF50"
+            android:layout_marginTop="2dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:id="@+id/tvApptExperience"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10 yrs"
+                android:textSize="12sp"
+                android:textColor="#666666" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" ★ "
+                android:textColor="#FF9800"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvApptRating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4.6 (267)"
+                android:textSize="12sp"
+                android:textColor="#666666" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvApptStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Paid: ৳700"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#4CAF50"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/tvApptDetails"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Date: 28/09/2025, at 20:30\nPatient: Demo User - Self - 1234567890"
+            android:textSize="12sp"
+            android:textColor="#666666"
+            android:layout_marginTop="4dp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.DoctorApp_TTJS" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+    <style name="Theme.DoctorApp_TTJS" parent="Base.Theme.DoctorApp_TTJS" />
+</resources>

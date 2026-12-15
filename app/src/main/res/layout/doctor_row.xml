@@ -1,0 +1,137 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:background="?android:attr/selectableItemBackground">
+
+    <!-- Doctor Avatar/Initials -->
+    <TextView
+        android:id="@+id/tvDoctorInitials"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="#E3F2FD"
+        android:text="DM"
+        android:textColor="#1976D2"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textSize="16sp" />
+
+    <!-- Doctor Info -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="12dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvDoctorName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dr. Mithun Sarker"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#000000" />
+
+        <TextView
+            android:id="@+id/tvDoctorQualifications"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MBBS, BCS (Health), DCH (Pediatrics)"
+            android:textSize="12sp"
+            android:textColor="#666666" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:id="@+id/tvSpecialtyTag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="#E8F5E8"
+                android:text="Child Specialist"
+                android:textColor="#4CAF50"
+                android:textSize="10sp"
+                android:padding="4dp"
+                android:layout_marginEnd="8dp" />
+
+            <TextView
+                android:id="@+id/tvGeneralTag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="#F3E5F5"
+                android:text="General Physician"
+                android:textColor="#9C27B0"
+                android:textSize="10sp"
+                android:padding="4dp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvHospital"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Shaheed Suhrawardy Medical College Hospital"
+            android:textSize="12sp"
+            android:textColor="#4CAF50"
+            android:layout_marginTop="2dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:id="@+id/tvExperience"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="11+ Years"
+                android:textSize="12sp"
+                android:textColor="#666666" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" ★ "
+                android:textColor="#FF9800"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvRating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5 (2309)"
+                android:textSize="12sp"
+                android:textColor="#666666" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvFeeInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fee: ৳400 (inc. VAT)"
+            android:textSize="12sp"
+            android:textColor="#666666"
+            android:layout_marginTop="2dp" />
+    </LinearLayout>
+
+    <!-- Appointment Button -->
+    <Button
+        android:id="@+id/btnAppointment"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:text="Appointment"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#41ab5d"
+        android:textSize="12sp"
+        android:layout_gravity="bottom"
+        android:focusable="false"
+        android:focusableInTouchMode="false" />
+
+
+</LinearLayout>

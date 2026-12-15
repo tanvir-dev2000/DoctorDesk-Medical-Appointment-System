@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:background="#FFFFFF"
+    android:layout_marginBottom="8dp">
+
+    <!-- User Avatar/Initials -->
+    <TextView
+        android:id="@+id/tvUserInitials"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:background="#4CAF50"
+        android:text="JD"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginEnd="16dp" />
+
+    <!-- User Details Container -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- User Name -->
+        <TextView
+            android:id="@+id/tvUserName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="John Doe"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#000000" />
+
+        <!-- Relation -->
+        <TextView
+            android:id="@+id/tvUserFamily"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#E3F2FD"
+            android:textColor="#1976D2"
+            android:text="Family"
+            android:textSize="14sp"
+            android:padding="4dp"
+            android:layout_marginTop="2dp" />
+
+        <!-- Weight and Height Row -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp">
+
+            <TextView
+                android:id="@+id/tvUserWeight"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚖️ 70 kg"
+                android:textSize="12sp"
+                android:textColor="#666666"
+                android:layout_marginEnd="16dp" />
+
+            <TextView
+                android:id="@+id/tvUserHeight"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📏 5'8"
+                android:textSize="12sp"
+                android:textColor="#666666" />
+
+        </LinearLayout>
+
+        <!-- Phone and DOB Row -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:id="@+id/tvUserPhone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📞 01234567890"
+                android:textSize="12sp"
+                android:textColor="#666666"
+                android:layout_marginEnd="16dp" />
+
+            <TextView
+                android:id="@+id/tvUserDOB"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🎂 1990-01-01"
+                android:textSize="12sp"
+                android:textColor="#666666" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>

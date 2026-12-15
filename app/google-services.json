@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "74534477735",
+    "project_id": "doctorappttjs",
+    "storage_bucket": "doctorappttjs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74534477735:android:db8df32e6b95920647e082",
+        "android_client_info": {
+          "package_name": "com.example.doctorapp_ttjs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9YRaFqgOhYweawGZ1OyQrWJ9e8D01k9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
